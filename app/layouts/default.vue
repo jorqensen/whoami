@@ -29,11 +29,8 @@ const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
             :toggle="{ color: 'neutral', variant: 'ghost' }"
             class="fixed inset-x-0 top-0 bg-default/70"
         >
-            <template #title>
-                <UIcon
-                    name="i-ph-hash-duotone"
-                    class="size-7 text-default"
-                />
+            <template #left>
+                <AppLogo />
             </template>
 
             <UNavigationMenu
@@ -82,9 +79,7 @@ const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
         >
             <template #left>
                 <div class="flex flex-col gap-1">
-                    <p class="font-medium text-highlighted">
-                        {{ profile.name }}
-                    </p>
+                    <AppLogo class="self-start" />
                     <p class="text-sm text-muted">
                         © {{ new Date().getFullYear() }} · {{ profile.role }} · {{ profile.location }}
                     </p>

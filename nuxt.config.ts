@@ -58,6 +58,12 @@ export default defineNuxtConfig({
         }
     },
 
+    fonts: {
+        families: [
+            { name: 'Playfair Display', weights: [700], styles: ['normal', 'italic'], subsets: ['latin'] }
+        ]
+    },
+
     image: {
         format: ['avif', 'webp'],
         quality: 80
