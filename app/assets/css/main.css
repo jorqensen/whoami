@@ -2,7 +2,7 @@
 @import "@nuxt/ui";
 
 @theme static {
-  --font-sans: 'Geist', sans-serif;
+  --font-sans: 'Bricolage Grotesque', sans-serif;
   --font-heading: 'Lora', Georgia, serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --font-logo: 'Playfair Display', Georgia, serif;
