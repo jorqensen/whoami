@@ -70,6 +70,8 @@ const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
             </template>
         </UHeader>
 
+        <SeasonalEffects />
+
         <UMain>
             <slot />
         </UMain>
