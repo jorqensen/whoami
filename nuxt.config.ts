@@ -50,18 +50,18 @@ export default defineNuxtConfig({
         }
     },
 
+    fonts: {
+        families: [
+            { name: 'Playfair Display', weights: [700], styles: ['normal', 'italic'], subsets: ['latin'] }
+        ]
+    },
+
     icon: {
         clientBundle: {
             scan: {
                 globInclude: ['app/**/*.{vue,ts,md,yml,yaml}', 'content/**/*.{md,yml,yaml}']
             }
         }
-    },
-
-    fonts: {
-        families: [
-            { name: 'Playfair Display', weights: [700], styles: ['normal', 'italic'], subsets: ['latin'] }
-        ]
     },
 
     image: {

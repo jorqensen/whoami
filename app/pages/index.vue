@@ -158,7 +158,7 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
                         }"
                     >
                         <template
-                            v-if="'link' in item"
+                            v-if="item.link"
                             #description
                         >
                             {{ item.text }}
