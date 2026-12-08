@@ -48,7 +48,7 @@ const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
                     size="sm"
                     class="max-lg:hidden"
                 />
-                <ThemeToggle />
+                <SiteSettings />
             </template>
 
             <template #body>
