@@ -35,3 +35,9 @@ Personal portfolio/blog: Nuxt 4 + Nuxt UI v4 (Tailwind CSS 4) + Nuxt Content v3 
 - Icons are bundled client-side by scanning `app/**/*.{vue,ts,md,yml,yaml}` and `content/**/*.{md,yml,yaml}` for `i-*` names (`icon.clientBundle.scan`). Use literal icon names, since dynamically built names won't be bundled. Icon set available: `@iconify-json/ph` (Phosphor; duotone variants for decorative icons).
 - Images are served as avif/webp at quality 80 via `@nuxt/image`.
 - `.nuxt`, `.output`, `.data`, and `dist` are generated directories.
+
+## Dependencies and CI
+
+- Renovate (`renovate.json`) opens dependency PRs on Monday mornings. Minor and patch updates are grouped into one PR and merged automatically when CI passes, while major updates wait for review. The TypeScript 7 PR is left open on purpose: its CI fails typecheck until vue-tsc supports TS 7, and Renovate refreshes it whenever `main` changes, so a green check means it's ready to merge.
+- `.github/workflows/ci.yml` runs lint, typecheck and build on every PR and on pushes to `main`. It gates Renovate's automatic merges.
+- `vercel.json` turns off Vercel deployments for `renovate/**` branches. `main` still deploys to production.
