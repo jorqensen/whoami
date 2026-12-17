@@ -46,7 +46,7 @@ export default defineAppConfig({
             warning: 'i-ph-warning'
         },
         colors: {
-            primary: 'amber',
+            primary: 'teal',
             neutral: 'neutral'
         },
         pageSection: {

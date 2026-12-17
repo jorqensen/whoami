@@ -138,7 +138,7 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
                         :alt="`Portrait of ${profile.name}`"
                         width="544"
                         height="680"
-                        loading="lazy"
+                        sizes="192px md:240px lg:272px"
                         decoding="async"
                         class="aspect-4/5 w-full -rotate-2 rounded-2xl border-4 border-default object-cover shadow-xl transition duration-300 ease-out hover:rotate-0 hover:scale-[1.02] motion-reduce:transition-none"
                     />
@@ -151,6 +151,7 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
                         :title="item.title"
                         :description="item.text"
                         :icon="item.icon"
+                        role="listitem"
                         :ui="{
                             leadingIcon: 'size-6 text-primary',
                             title: 'text-lg font-medium',
@@ -221,7 +222,7 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
                 :class="orientation === 'horizontal' ? 'max-md:hidden' : 'md:hidden'"
                 size="xs"
                 color="primary"
-                :ui="{ date: 'font-mono text-xs', title: 'text-xl font-medium' }"
+                :ui="{ date: 'font-mono text-xs text-muted', title: 'text-xl font-medium' }"
             >
                 <template #description="{ item }">
                     <p class="text-primary">

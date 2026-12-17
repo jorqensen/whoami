@@ -4,7 +4,7 @@
 @theme static {
   --font-sans: 'Bricolage Grotesque', sans-serif;
   --font-heading: 'Lora', Georgia, serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
   --font-logo: 'Playfair Display', Georgia, serif;
 }
 
@@ -26,4 +26,9 @@ html {
 ::selection {
   background-color: color-mix(in oklab, var(--ui-primary) 30%, transparent);
   color: var(--ui-text-highlighted);
+}
+
+/* Teal 500 is too light for text on white (2.4:1), so light mode uses 700 (5.4:1). Dark mode keeps Nuxt UI's 400 (9.6:1). */
+:root:not(.dark) {
+  --ui-primary: var(--ui-color-primary-700);
 }
