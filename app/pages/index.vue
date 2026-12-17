@@ -256,38 +256,26 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
 
                 <UCollapsible v-model:open="showEarlier">
                     <template #content>
-                        <UPageGrid class="pt-10 lg:grid-cols-2">
-                            <UPageCard
+                        <ol class="mx-auto max-w-4xl pt-10">
+                            <li
                                 v-for="item in earlier"
                                 :key="item.title + item.date"
-                                :title="item.title"
-                                variant="subtle"
-                                :ui="{ title: 'text-lg font-medium' }"
+                                class="grid gap-x-8 gap-y-1 border-t border-dashed border-default py-5 first:border-t-0 sm:grid-cols-[8rem_1fr_auto] sm:items-baseline"
                             >
-                                <template #header>
-                                    <div class="flex items-center justify-between gap-3">
-                                        <span class="text-sm text-muted">{{ item.description }}</span>
-                                        <UBadge
-                                            :label="item.date"
-                                            color="neutral"
-                                            variant="subtle"
-                                            class="font-mono"
-                                        />
-                                    </div>
-                                </template>
-                                <template #footer>
-                                    <div class="flex flex-wrap gap-2">
-                                        <UBadge
-                                            v-for="t in item.tags"
-                                            :key="t"
-                                            :label="t"
-                                            color="neutral"
-                                            variant="outline"
-                                        />
-                                    </div>
-                                </template>
-                            </UPageCard>
-                        </UPageGrid>
+                                <span class="font-mono text-xs text-muted">{{ item.date }}</span>
+                                <div>
+                                    <h3 class="font-sans font-medium text-highlighted">
+                                        {{ item.title }}
+                                    </h3>
+                                    <p class="text-sm text-primary">
+                                        {{ item.description }}
+                                    </p>
+                                </div>
+                                <p class="font-mono text-xs tracking-wide text-dimmed uppercase sm:text-right">
+                                    {{ item.tags.join(' / ') }}
+                                </p>
+                            </li>
+                        </ol>
                     </template>
                 </UCollapsible>
             </template>
