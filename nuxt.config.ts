@@ -57,6 +57,9 @@ export default defineNuxtConfig({
     },
 
     icon: {
+        customCollections: [
+            { prefix: 'brand', dir: './app/assets/icons' }
+        ],
         clientBundle: {
             scan: {
                 globInclude: ['app/**/*.{vue,ts,md,yml,yaml}', 'content/**/*.{md,yml,yaml}']

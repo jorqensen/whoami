@@ -24,22 +24,61 @@ export const profile = {
         },
     ],
     skills: [
-        { label: 'VS Code', icon: 'i-ph-code-duotone' },
-        { label: 'PhpStorm', icon: 'i-ph-lightning-duotone' },
-        { label: 'PHP', icon: 'i-ph-brackets-curly-duotone' },
-        { label: 'Go', icon: 'i-ph-file-code-duotone' },
-        { label: 'React', icon: 'i-ph-atom-duotone' },
-        { label: 'Vue.js', icon: 'i-ph-file-vue-duotone' },
-        { label: 'SolidJS', icon: 'i-ph-circles-three-duotone' },
-        { label: 'Svelte', icon: 'i-ph-fire-duotone' },
-        { label: 'PostgreSQL', icon: 'i-ph-database-duotone' },
-        { label: 'Bun', icon: 'i-ph-bread-duotone' },
-        { label: 'Deno', icon: 'i-ph-hexagon-duotone' },
-        { label: 'Bash', icon: 'i-ph-terminal-window-duotone' },
-        { label: 'Linux', icon: 'i-ph-linux-logo-duotone' },
-        { label: 'Windows', icon: 'i-ph-windows-logo-duotone' },
-        { label: 'Ansible', icon: 'i-ph-gear-six-duotone' },
-        { label: 'Docker', icon: 'i-ph-cube-duotone' },
+        {
+            label: 'Languages',
+            items: [
+                { label: 'TypeScript', icon: 'i-simple-icons-typescript' },
+                { label: 'JavaScript', icon: 'i-simple-icons-javascript' },
+                { label: 'PHP', icon: 'i-simple-icons-php' },
+                { label: 'Go', icon: 'i-simple-icons-go' },
+                { label: 'Bash', icon: 'i-simple-icons-gnubash' },
+            ],
+        },
+        {
+            label: 'Frontend',
+            items: [
+                { label: 'Vue.js', icon: 'i-simple-icons-vuedotjs' },
+                { label: 'React', icon: 'i-simple-icons-react' },
+                { label: 'Svelte', icon: 'i-simple-icons-svelte' },
+                { label: 'SolidJS', icon: 'i-simple-icons-solid' },
+                { label: 'Tailwind CSS', icon: 'i-simple-icons-tailwindcss' },
+            ],
+        },
+        {
+            label: 'Runtimes',
+            items: [
+                { label: 'Node.js', icon: 'i-simple-icons-nodedotjs' },
+                { label: 'Bun', icon: 'i-simple-icons-bun' },
+                { label: 'Deno', icon: 'i-simple-icons-deno' },
+            ],
+        },
+        {
+            label: 'Databases',
+            items: [
+                { label: 'PostgreSQL', icon: 'i-simple-icons-postgresql' },
+                { label: 'MariaDB', icon: 'i-simple-icons-mariadb' },
+                { label: 'MySQL', icon: 'i-simple-icons-mysql' },
+                { label: 'SQLite', icon: 'i-simple-icons-sqlite' },
+                { label: 'MongoDB', icon: 'i-simple-icons-mongodb' },
+                { label: 'SurrealDB', icon: 'i-simple-icons-surrealdb' },
+            ],
+        },
+        {
+            label: 'Infrastructure',
+            items: [
+                { label: 'Docker', icon: 'i-simple-icons-docker' },
+                { label: 'Ansible', icon: 'i-simple-icons-ansible' },
+                { label: 'Linux', icon: 'i-simple-icons-linux' },
+                { label: 'Windows', icon: 'i-brand-windows' },
+            ],
+        },
+        {
+            label: 'Editors',
+            items: [
+                { label: 'Zed', icon: 'i-simple-icons-zedindustries' },
+                { label: 'VS Code', icon: 'i-brand-vscode' },
+            ],
+        },
     ],
 };
 

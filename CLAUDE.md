@@ -32,7 +32,7 @@ Personal portfolio/blog: Nuxt 4 + Nuxt UI v4 (Tailwind CSS 4) + Nuxt Content v3 
 ## Conventions
 
 - Code style is enforced by ESLint stylistic config in `nuxt.config.ts`: 4-space indent, single quotes, semicolons, 1tbs braces, trailing commas only in multiline. `.editorconfig` matches (LF, final newline).
-- Icons are bundled client-side by scanning `app/**/*.{vue,ts,md,yml,yaml}` and `content/**/*.{md,yml,yaml}` for `i-*` names (`icon.clientBundle.scan`). Use literal icon names, since dynamically built names won't be bundled. Icon set available: `@iconify-json/ph` (Phosphor; duotone variants for decorative icons).
+- Icons are bundled client-side by scanning `app/**/*.{vue,ts,md,yml,yaml}` and `content/**/*.{md,yml,yaml}` for `i-*` names (`icon.clientBundle.scan`). Use literal icon names, since dynamically built names won't be bundled. Icon sets: `@iconify-json/ph` (Phosphor; duotone variants for decorative icons) and `@iconify-json/simple-icons` (`i-simple-icons-*`, monochrome brand logos for the skills list). Brand logos Simple Icons lacks (Microsoft) are local SVGs in `app/assets/icons/`, registered as the `brand` custom collection (`i-brand-*`); keep them `fill="currentColor"` on a 24×24 viewBox.
 - Images are served as avif/webp at quality 80 via `@nuxt/image`.
 - `.nuxt`, `.output`, `.data`, and `dist` are generated directories.
 

@@ -7,7 +7,6 @@ const taglineParts = profile.tagline.split(' · ');
 
 const FEATURED_COUNT = 4;
 const showEarlier = ref(false);
-const showSkills = ref(false);
 
 const toItem = (job: typeof experience[number]) => ({
     date: job.period,
@@ -176,33 +175,35 @@ const contactLinks = socials.map(s => ({ label: s.label, to: s.href, target: '_b
                 </UPageList>
             </div>
 
-            <USeparator class="mt-12">
-                <UButton
-                    :label="showSkills ? 'Hide tools & technologies' : 'Show tools & technologies'"
-                    color="neutral"
-                    variant="link"
-                    size="sm"
-                    :trailing-icon="showSkills ? 'i-ph-caret-up' : 'i-ph-caret-down'"
-                    :aria-expanded="showSkills"
-                    @click="showSkills = !showSkills"
-                />
-            </USeparator>
+            <USeparator
+                class="mt-12"
+                label="Tools & technologies"
+            />
 
-            <UCollapsible v-model:open="showSkills">
-                <template #content>
-                    <div class="flex flex-wrap justify-center gap-2 pt-6">
-                        <UBadge
-                            v-for="skill in profile.skills"
+            <div class="grid gap-8 pt-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div
+                    v-for="group in profile.skills"
+                    :key="group.label"
+                >
+                    <h3 class="mb-3 font-mono text-xs tracking-[0.2em] text-muted uppercase">
+                        {{ group.label }}
+                    </h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li
+                            v-for="skill in group.items"
                             :key="skill.label"
-                            :label="skill.label"
-                            :icon="skill.icon"
-                            color="neutral"
-                            variant="outline"
-                            size="lg"
-                        />
-                    </div>
-                </template>
-            </UCollapsible>
+                        >
+                            <UBadge
+                                :label="skill.label"
+                                :icon="skill.icon"
+                                color="neutral"
+                                variant="soft"
+                                size="lg"
+                            />
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </UPageSection>
 
         <USeparator />
