@@ -15,7 +15,8 @@ const nav = [
     { label: 'Experience', to: '/#experience', active: false },
     { label: 'OSS', to: '/#code', active: false },
     { label: 'Writing', to: '/writing', active: false },
-    { label: 'Uses', to: '/uses', active: false }
+    { label: 'Uses', to: '/uses', active: false },
+    { label: 'Gaming', to: '/gaming', active: false }
 ];
 
 const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
